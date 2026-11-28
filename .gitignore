@@ -1,0 +1,14 @@
+# OAuth secrets -- never commit these
+client_secret.json
+client_secret*.json
+token.json
+
+# Your subscription backups
+subscriptions_backup_*.json
+subscriptions_backup_*.csv
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
